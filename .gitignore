@@ -1,0 +1,13 @@
+# Spring Boot
+demo/target/
+demo/.idea/
+demo/*.iml
+
+# Node / Vue
+projects/node_modules/
+projects/dist/
+projects/.env.local
+projects/.env.*.local
+
+# 系统文件
+.DS_Store
